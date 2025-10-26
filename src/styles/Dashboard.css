@@ -1,0 +1,133 @@
+:root {
+  /* iOS 17 modern colors */
+  --ios-bg: #f2f2f7;
+  --ios-card-bg: rgba(255, 255, 255, 0.85);
+  --ios-accent: #007aff;
+  --income-color: #34c759;
+  --expense-color: #ff3b30;
+  --shadow-small: 0 2px 5px rgba(0, 0, 0, 0.08);
+  --shadow-large: 0 12px 30px rgba(0, 0, 0, 0.12);
+  --radius-xl: 24px;
+  --label-color: #6e6e73;
+}
+
+.dashboard {
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: var(--ios-bg);
+}
+
+/* Grid Layout */
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+}
+
+/* Modern Card */
+.dashboard-card {
+  background: var(--ios-card-bg);
+  padding: 1.5rem;
+  border-radius: var(--radius-xl);
+  border: none;
+  box-shadow: var(--shadow-small);
+  backdrop-filter: blur(15px);
+  transition: all 0.25s ease;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.dashboard-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(145deg, rgba(0, 122, 255, 0.05), transparent);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.dashboard-card:hover::after {
+  opacity: 1;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-4px) scale(1.02);
+  box-shadow: var(--shadow-large);
+}
+
+/* Card Type Borders */
+.dashboard-card.balance {
+  border-left: 6px solid var(--ios-accent);
+}
+
+.dashboard-card.income {
+  border-left: 6px solid var(--income-color);
+}
+
+.dashboard-card.expense {
+  border-left: 6px solid var(--expense-color);
+}
+
+/* Card Header */
+.dashboard-card h3 {
+  font-size: 0.9rem;
+  color: var(--label-color);
+  margin-bottom: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Amount Text */
+.amount {
+  font-size: 1.9rem;
+  font-weight: 700;
+  margin: 0;
+  font-feature-settings: "tnum";
+  font-variant-numeric: tabular-nums;
+  transition: color 0.3s ease;
+}
+
+.amount.positive {
+  color: var(--income-color);
+}
+
+.amount.negative {
+  color: var(--expense-color);
+}
+
+/* Trend Info */
+.dashboard-card .trend {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.85rem;
+  margin-top: 0.75rem;
+  color: var(--label-color);
+}
+
+.trend.positive {
+  color: var(--income-color);
+}
+
+.trend.negative {
+  color: var(--expense-color);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .dashboard-cards {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+
+  .dashboard-card {
+    padding: 1.25rem;
+  }
+
+  .amount {
+    font-size: 1.6rem;
+  }
+}

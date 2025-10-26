@@ -2,42 +2,115 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
+    <link rel="icon" href="src/icons/icon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#000000" />
-    <meta
-      name="description"
-      content="Web site created using create-react-app"
-    />
-    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
-    <!--
-      manifest.json provides metadata used when your web app is installed on a
-      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/
-    -->
-    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
-    <!--
-      Notice the use of %PUBLIC_URL% in the tags above.
-      It will be replaced with the URL of the `public` folder during the build.
-      Only files inside the `public` folder can be referenced from the HTML.
+    <meta name="theme-color" content="#007AFF" />
+    
+    <!-- Primary Meta Tags -->
+    <meta name="title" content="Expense Tracker Pro - Smart Financial Management" />
+    <meta name="description" content="Take control of your financial future with Expense Tracker Pro. Track expenses, manage budgets, set financial goals, and optimize your taxes in one powerful application." />
+    <meta name="keywords" content="expense tracker, budget manager, financial planning, money management, personal finance, investment tracker, debt management, tax planning" />
+    <meta name="author" content="Hasan Iqram" />
+    <meta name="robots" content="index, follow" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://yourdomain.com/" />
+    <meta property="og:title" content="Expense Tracker Pro - Smart Financial Management" />
+    <meta property="og:description" content="Take control of your financial future with Expense Tracker Pro. Track expenses, manage budgets, set financial goals, and optimize your taxes." />
+    <meta property="og:image" content="%PUBLIC_URL%/social-preview.png" />
+    <meta property="og:site_name" content="Expense Tracker Pro" />
 
-      Unlike "/favicon.ico" or "favicon.ico", "%PUBLIC_URL%/favicon.ico" will
-      work correctly both with client-side routing and a non-root public URL.
-      Learn how to configure a non-root public URL by running `npm run build`.
-    -->
-    <title>React App</title>
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://yourdomain.com/" />
+    <meta property="twitter:title" content="Expense Tracker Pro - Smart Financial Management" />
+    <meta property="twitter:description" content="Take control of your financial future with Expense Tracker Pro. Track expenses, manage budgets, set financial goals, and optimize your taxes." />
+    <meta property="twitter:image" content="%PUBLIC_URL%/social-preview.png" />
+    <meta property="twitter:creator" content="@hasaniqram" />
+
+    <!-- Apple Touch Icons -->
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="%PUBLIC_URL%/apple-touch-icon.png">
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+    
+    <!-- Mobile Web App Capable - Fixed deprecated tag -->
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    
+    <!-- Preconnect to external domains for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://yourdomain.com/" />
+
+    <!-- Structured Data for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Expense Tracker Pro",
+      "description": "Smart financial management application for tracking expenses, managing budgets, and planning taxes",
+      "url": "https://yourdomain.com/",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Web Browser",
+      "permissions": "browser",
+      "author": {
+        "@type": "Person",
+        "name": "Hasan Iqram",
+        "url": "https://github.com/hasaniqram"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "screenshot": "%PUBLIC_URL%/screenshot.png"
+    }
+    </script>
+
+    <!-- iOS Meta Tags -->
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Expense Tracker Pro">
+    
+    <!-- Windows Meta Tags -->
+    <meta name="msapplication-TileColor" content="#007AFF">
+    <meta name="msapplication-TileImage" content="%PUBLIC_URL%/mstile-144x144.png">
+    
+    <!-- PWA Theme Color -->
+    <meta name="theme-color" content="#007AFF" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0A84FF" media="(prefers-color-scheme: dark)">
+
+    <title>Expense Tracker Pro - Smart Financial Management & Budget Planning</title>
   </head>
   <body>
-    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <noscript>
+      <div style="text-align: center; padding: 2rem; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;">
+        <h1>JavaScript Required</h1>
+        <p>You need to enable JavaScript to run Expense Tracker Pro.</p>
+        <p>This is a modern web application that requires JavaScript for full functionality.</p>
+      </div>
+    </noscript>
+    
     <div id="root"></div>
-    <!--
-      This HTML file is a template.
-      If you open it directly in the browser, you will see an empty page.
-
-      You can add webfonts, meta tags, or analytics to this file.
-      The build step will place the bundled scripts into the <body> tag.
-
-      To begin the development, run `npm start` or `yarn start`.
-      To create a production bundle, use `npm run build` or `yarn build`.
-    -->
+    
+    <!-- Copyright Notice -->
+    <script type="text/javascript">
+      // Add copyright notice to console
+      console.log(`
+        ╔═══════════════════════════════════════════════════╗
+        ║              Expense Tracker Pro                  ║
+        ║         Smart Financial Management App            ║
+        ║                                                   ║
+        ║           Developed by Hasan Iqram                ║
+        ║        Copyright © 2024 - All rights reserved     ║
+        ║                                                   ║
+        ║    Thank you for using our financial tool!        ║
+        ╚═══════════════════════════════════════════════════╝
+      `);
+    </script>
   </body>
 </html>
